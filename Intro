@@ -1,0 +1,24 @@
+Master Data is the core, long term business data used across transactions and modules in SAP. 
+
+It included information like materials, vendors, customes and purchasing details.
+
+It ensure considtency, data accuracy, and integration across all SAP moduless
+
+Master Data - Static data - Material master, vendor master, Customer master, FI executioner - acts as ref for transaction data.
+Transaction Data - Dynamic Data - During business processes - dependent on master data for execution.
+
+Different types of master data
+1. Material Master
+2. Vendor/Supplier Master
+3. Customer Master
+4. Financial Master Data
+5. Service Master
+6. Purchase Info Records
+7. Source List
+8. Quota Arrangement
+9. Condition Master
+
+
+
+
+
